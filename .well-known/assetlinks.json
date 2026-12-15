@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.scrollrsi.sphere.v2",
+      "sha256_cert_fingerprints": ["73:EF:77:77:A9:58:BB:9D:3C:8C:C8:4C:B2:89:17:E7:B3:FD:EF:96:CC:AD:D7:9C:79:43:D9:9A:CD:47:61:75"]
+    }
+  }
+]
