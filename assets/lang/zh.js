@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.zh = {
  "variantsLabel": "Framing 变体",
 vcTitle:"Framing 变体",vcSub:"变体聚焦 Sphere 如何构图你的捕获。捕获、排序和文件夹照常工作。",vcStd:"标准",vcStdD:"适用于任何捕获，如今天一样",vcStu:"学生助手",vcStuD:"学习材料：文件夹变成科目，提示词拆解主题",vcDev:"DevOps 助手",vcDevD:"错误、日志和代码：提示词指向修复",vcPer:"个人助手",vcPerD:"消息、账单和预订：提示词整理要做的事",vcMgr:"经理助手",vcMgrD:"报告和提案：提示词帮助你决策",
  "pv2_001": "Sphere 隐私政策",
- "pv2_002": "最后更新：[publication date]",
+ "pv2_002": "最后更新：2026年12月25日",
  "pv2_003": "捕获文件留在你的手机上。Framing 和 Sorting 将捕获的文本发送到 Sphere Cloud。Cloud Reading 发送其图片。",
  "pv2_004": "我们是谁",
  "pv2_005": "Sphere 由 Yacine Zairi 发布，他负责你的个人数据如何使用（“数据控制者”）。如对本政策或你的数据有疑问，请写信至 Yacine@kubeai.info。",

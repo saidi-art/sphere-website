@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.id = {
  "variantsLabel": "Varian Framing",
 vcTitle:"Varian Framing",vcSub:"Varian memfokuskan cara Sphere membingkai tangkapan Anda. Tangkap, sortir, dan folder bekerja seperti biasa.",vcStd:"Standar",vcStdD:"Untuk tangkapan apa pun, seperti hari ini",vcStu:"Asisten pelajar",vcStuD:"Materi belajar: folder menjadi mata pelajaran, prompt memecah topik",vcDev:"Asisten DevOps",vcDevD:"Error, log, dan kode: prompt mengarah ke perbaikan",vcPer:"Asisten pribadi",vcPerD:"Pesan, tagihan, dan pemesanan: prompt memilah apa yang harus dilakukan",vcMgr:"Asisten manajer",vcMgrD:"Laporan dan proposal: prompt membantu Anda memutuskan",
  "pv2_001": "Kebijakan privasi Sphere",
- "pv2_002": "Terakhir diperbarui: [publication date]",
+ "pv2_002": "Terakhir diperbarui: 25 Desember 2026",
  "pv2_003": "File tangkapan tetap di ponsel Anda. Framing dan Sorting mengirim teks tangkapan ke Sphere Cloud. Cloud Reading mengirim gambarnya.",
  "pv2_004": "Siapa kami",
  "pv2_005": "Sphere diterbitkan oleh Yacine Zairi, yang bertanggung jawab atas cara data pribadi Anda digunakan (“pengendali data”). Untuk pertanyaan apa pun tentang kebijakan ini atau data Anda, tulis ke Yacine@kubeai.info.",

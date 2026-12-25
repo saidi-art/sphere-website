@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.nl = {
  "variantsLabel": "Framing-varianten",
 vcTitle:"Framing-varianten",vcSub:"Een variant focust hoe Sphere je vastleggingen kadert. Vastleggen, sorteren en mappen werken als altijd.",vcStd:"Standaard",vcStdD:"Voor elke vastlegging, zoals vandaag",vcStu:"Studentenassistent",vcStuD:"Studiemateriaal: mappen worden vakken, prompts breken het onderwerp af",vcDev:"DevOps-assistent",vcDevD:"Fouten, logs en code: prompts richten zich op de oplossing",vcPer:"Persoonlijke assistent",vcPerD:"Berichten, rekeningen en boekingen: prompts sorteren wat te doen",vcMgr:"Managerassistent",vcMgrD:"Rapporten en voorstellen: prompts helpen je beslissen",
  "pv2_001": "Privacybeleid van Sphere",
- "pv2_002": "Laatst bijgewerkt: [publication date]",
+ "pv2_002": "Laatst bijgewerkt: 25 december 2026",
  "pv2_003": "Vastleggingsbestanden blijven op je telefoon. Framing en Sorting sturen de tekst van een vastlegging naar Sphere Cloud. Cloud Reading stuurt de afbeelding ervan.",
  "pv2_004": "Wie wij zijn",
  "pv2_005": "Sphere wordt uitgegeven door Yacine Zairi, die verantwoordelijk is voor hoe je persoonsgegevens worden gebruikt (de “verwerkingsverantwoordelijke”). Schrijf voor elke vraag over dit beleid of je gegevens naar Yacine@kubeai.info.",

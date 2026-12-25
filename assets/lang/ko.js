@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.ko = {
  "variantsLabel": "Framing 변형",
 vcTitle:"Framing 변형",vcSub:"변형은 Sphere가 캡처를 프레이밍하는 방식에 초점을 맞춥니다. 캡처, 정렬, 폴더는 평소대로 작동합니다.",vcStd:"표준",vcStdD:"오늘처럼 모든 캡처에",vcStu:"학생 도우미",vcStuD:"학습 자료: 폴더가 과목이 되고 프롬프트가 주제를 나눕니다",vcDev:"DevOps 도우미",vcDevD:"오류, 로그, 코드: 프롬프트는 수정을 목표로 합니다",vcPer:"개인 도우미",vcPerD:"메시지, 청구서, 예약: 프롬프트가 할 일을 정리합니다",vcMgr:"관리자 도우미",vcMgrD:"보고서와 제안: 프롬프트가 결정을 돕습니다",
  "pv2_001": "Sphere 개인정보처리방침",
- "pv2_002": "최종 업데이트: [publication date]",
+ "pv2_002": "최종 업데이트: 2026년 12월 25일",
  "pv2_003": "캡처 파일은 휴대폰에 남습니다. Framing과 Sorting은 캡처 텍스트를 Sphere Cloud로 보냅니다. Cloud Reading은 이미지를 보냅니다.",
  "pv2_004": "우리는 누구인가",
  "pv2_005": "Sphere의 게시자는 Yacine Zairi이며, 개인정보 사용 방식에 책임을 집니다(“개인정보 관리자”). 이 방침이나 데이터에 대한 질문은 Yacine@kubeai.info로 보내세요.",

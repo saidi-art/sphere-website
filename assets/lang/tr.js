@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.tr = {
  "variantsLabel": "Framing varyantları",
 vcTitle:"Framing varyantları",vcSub:"Bir varyant, Sphere'in yakalamalarınızı nasıl çerçevelediğine odaklanır. Yakalama, sıralama ve klasörler her zamanki gibi çalışır.",vcStd:"Standart",vcStdD:"Her yakalama için, bugünkü gibi",vcStu:"Öğrenci asistanı",vcStuD:"Çalışma materyali: klasörler ders olur, promptlar konuyu parçalar",vcDev:"DevOps asistanı",vcDevD:"Hatalar, günlükler ve kod: promptlar çözümü hedefler",vcPer:"Kişisel asistan",vcPerD:"Mesajlar, faturalar ve rezervasyonlar: promptlar ne yapılacağını sıralar",vcMgr:"Yönetici asistanı",vcMgrD:"Raporlar ve öneriler: promptlar karar vermenize yardım eder",
  "pv2_001": "Sphere gizlilik politikası",
- "pv2_002": "Son güncelleme: [publication date]",
+ "pv2_002": "Son güncelleme: 25 Aralık 2026",
  "pv2_003": "Yakalama dosyaları telefonunuzda kalır. Framing ve Sorting bir yakalamanın metnini Sphere Cloud'a gönderir. Cloud Reading görüntüsünü gönderir.",
  "pv2_004": "Biz kimiz",
  "pv2_005": "Sphere, kişisel verilerinizin nasıl kullanıldığından sorumlu olan Yacine Zairi tarafından yayımlanır (“veri sorumlusu”). Bu politika veya verilerinizle ilgili her soru için Yacine@kubeai.info adresine yazın.",

@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.es = {
  "variantsLabel": "Variantes de Framing",
 vcTitle:"Variantes de Framing",vcSub:"Una variante enfoca cómo Sphere encuadra tus capturas. Captura, clasificación y carpetas funcionan como siempre.",vcStd:"Estándar",vcStdD:"Para cualquier captura, como hoy",vcStu:"Asistente de estudiante",vcStuD:"Material de estudio: las carpetas se vuelven materias, los prompts desglosan el tema",vcDev:"Asistente DevOps",vcDevD:"Errores, registros y código: los prompts apuntan a la solución",vcPer:"Asistente personal",vcPerD:"Mensajes, facturas y reservas: los prompts ordenan qué hacer",vcMgr:"Asistente de gerente",vcMgrD:"Informes y propuestas: los prompts te ayudan a decidir",
  "pv2_001": "Política de privacidad de Sphere",
- "pv2_002": "Última actualización: [publication date]",
+ "pv2_002": "Última actualización: 25 de diciembre de 2026",
  "pv2_003": "Los archivos de captura permanecen en tu teléfono. Framing y Sorting envían el texto de una captura a Sphere Cloud. Cloud Reading envía su imagen.",
  "pv2_004": "Quiénes somos",
  "pv2_005": "Sphere lo publica Yacine Zairi, que es responsable de cómo se utilizan tus datos personales (el «responsable del tratamiento»). Para cualquier pregunta sobre esta política o tus datos, escribe a Yacine@kubeai.info.",

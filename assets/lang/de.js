@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.de = {
  "variantsLabel": "Framing-Varianten",
 vcTitle:"Framing-Varianten",vcSub:"Eine Variante fokussiert, wie Sphere deine Aufnahmen rahmt. Aufnahme, Sortierung und Ordner funktionieren wie immer.",vcStd:"Standard",vcStdD:"Für jede Aufnahme, wie heute",vcStu:"Studentenassistent",vcStuD:"Lernmaterial: Ordner werden Fächer, Prompts gliedern das Thema",vcDev:"DevOps-Assistent",vcDevD:"Fehler, Logs und Code: Prompts zielen auf die Lösung",vcPer:"Persönlicher Assistent",vcPerD:"Nachrichten, Rechnungen und Buchungen: Prompts sortieren, was zu tun ist",vcMgr:"Manager-Assistent",vcMgrD:"Berichte und Vorschläge: Prompts helfen bei Entscheidungen",
  "pv2_001": "Datenschutzerklärung von Sphere",
- "pv2_002": "Zuletzt aktualisiert: [publication date]",
+ "pv2_002": "Zuletzt aktualisiert: 25. Dezember 2026",
  "pv2_003": "Aufnahmedateien bleiben auf deinem Handy. Framing und Sorting senden den Text einer Aufnahme an Sphere Cloud. Cloud Reading sendet ihr Bild.",
  "pv2_004": "Wer wir sind",
  "pv2_005": "Sphere wird von Yacine Zairi veröffentlicht, der dafür verantwortlich ist, wie deine personenbezogenen Daten verwendet werden (der „Verantwortliche“). Bei Fragen zu dieser Erklärung oder deinen Daten schreibe an Yacine@kubeai.info.",

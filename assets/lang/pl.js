@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.pl = {
  "variantsLabel": "Warianty Framing",
 vcTitle:"Warianty Framing",vcSub:"Wariant skupia sposób, w jaki Sphere kadruje Twoje zrzuty. Przechwytywanie, sortowanie i foldery działają jak zawsze.",vcStd:"Standardowy",vcStdD:"Do każdego zrzutu, jak dziś",vcStu:"Asystent studenta",vcStuD:"Materiał do nauki: foldery stają się przedmiotami, prompty rozkładają temat",vcDev:"Asystent DevOps",vcDevD:"Błędy, logi i kod: prompty celują w naprawę",vcPer:"Asystent osobisty",vcPerD:"Wiadomości, rachunki i rezerwacje: prompty porządkują, co robić",vcMgr:"Asystent menedżera",vcMgrD:"Raporty i propozycje: prompty pomagają decydować",
  "pv2_001": "Polityka prywatności Sphere",
- "pv2_002": "Ostatnia aktualizacja: [publication date]",
+ "pv2_002": "Ostatnia aktualizacja: 25 grudnia 2026",
  "pv2_003": "Pliki przechwyceń zostają na Twoim telefonie. Framing i Sorting wysyłają tekst przechwycenia do Sphere Cloud. Cloud Reading wysyła jego obraz.",
  "pv2_004": "Kim jesteśmy",
  "pv2_005": "Wydawcą Sphere jest Yacine Zairi. Odpowiada za sposób wykorzystywania Twoich danych osobowych (jako „administrator danych”). W przypadku pytań o tę politykę lub Twoje dane napisz na Yacine@kubeai.info.",

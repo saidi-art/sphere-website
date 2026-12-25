@@ -330,7 +330,7 @@ window.SPHERE_STRINGS.vi = {
  "variantsLabel": "Biến thể Framing",
 vcTitle:"Biến thể Framing",vcSub:"Biến thể tập trung cách Sphere đóng khung ảnh chụp của bạn. Chụp, sắp xếp và thư mục hoạt động như thường.",vcStd:"Tiêu chuẩn",vcStdD:"Cho mọi ảnh chụp, như hôm nay",vcStu:"Trợ lý học sinh",vcStuD:"Tài liệu học: thư mục thành môn học, prompt chia nhỏ chủ đề",vcDev:"Trợ lý DevOps",vcDevD:"Lỗi, nhật ký và mã: prompt hướng tới cách sửa",vcPer:"Trợ lý cá nhân",vcPerD:"Tin nhắn, hóa đơn và đặt chỗ: prompt sắp xếp việc cần làm",vcMgr:"Trợ lý quản lý",vcMgrD:"Báo cáo và đề xuất: prompt giúp bạn quyết định",
  "pv2_001": "Chính sách quyền riêng tư của Sphere",
- "pv2_002": "Cập nhật lần cuối: [publication date]",
+ "pv2_002": "Cập nhật lần cuối: 25 tháng 12, 2026",
  "pv2_003": "Tệp bản chụp ở lại trên điện thoại của bạn. Framing và Sorting gửi văn bản của bản chụp đến Sphere Cloud. Cloud Reading gửi hình ảnh của bản chụp.",
  "pv2_004": "Chúng tôi là ai",
  "pv2_005": "Sphere được xuất bản bởi Yacine Zairi, người chịu trách nhiệm về cách dữ liệu cá nhân của bạn được sử dụng (“bên kiểm soát dữ liệu”). Nếu có bất kỳ câu hỏi nào về chính sách này hoặc dữ liệu của bạn, hãy viết thư tới Yacine@kubeai.info.",
