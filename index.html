@@ -65,8 +65,7 @@
             <button class="btn" type="submit" data-i18n="joinBtn">Join the list</button>
           </form>
           <p class="join-msg" data-join-msg hidden style="display:none" aria-live="polite"></p>
-          <!-- Play: no link until public listing live. Launch swap: restore link to https://play.google.com/store/apps/details?id=app.scrollrsi.sphere -->
-          <p class="play-row"><span class="btn play-btn" aria-disabled="true" data-i18n="comingSoon">Coming soon to Google Play</span></p>
+          <p class="play-row"><a class="btn play-btn" href="https://play.google.com/store/apps/details?id=app.scrollrsi.sphere" data-i18n="playBtnT">Get Sphere on Google Play</a></p>
           <p class="hero-meta">
             <span data-i18n="heroNote" hidden style="display:none">One email at launch. Then the list is deleted.</span>
           </p>
@@ -380,9 +379,9 @@ Maya: Also, the keys go back on Friday.</p>
       </div>
 
       <div class="join-panel" id="joinPanel">
-        <h2 data-i18n="comingSoon">Coming soon to Google Play</h2>
+        <h2><span data-i18n="h1a">Capture here.</span> <span data-i18n="h1b">Drop it there.</span></h2>
         <p class="lead" data-i18n="accountLine">An account is required to capture.</p>
-        <!-- Play: no link until public listing live. Launch swap: restore link to https://play.google.com/store/apps/details?id=app.scrollrsi.sphere -->
+        <p class="play-row"><a class="btn play-btn" href="https://play.google.com/store/apps/details?id=app.scrollrsi.sphere" data-i18n="playBtnT">Get Sphere on Google Play</a></p>
         <!-- Join hidden until destination/retention decided (JOIN_ENABLED=false in home.js) -->
           <form class="join" data-join hidden style="display:none" novalidate>
           <input type="email" name="email" autocomplete="email" data-i18n-ph="emailPh" placeholder="Your email address" aria-label="Email">
