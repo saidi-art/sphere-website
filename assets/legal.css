@@ -1,0 +1,28 @@
+.legal .wrap{max-width:760px;margin:0 auto;padding:44px 20px 64px}
+.legal .eyebrow{font:600 12px/16px Sora,Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#8a7f63}
+.legal h1{font:800 34px/1.15 Sora,Inter,system-ui,sans-serif;margin:8px 0 4px;letter-spacing:-.01em}
+.legal .updated{color:#7a7160;font-size:14px;margin:0 0 18px}
+.legal .inapp{background:#F4EDDD;border:1px solid #E2D5B6;border-radius:12px;padding:14px 16px;font-weight:600;margin:0 0 6px;line-height:1.5}
+.legal section{margin:30px 0 0}
+.legal h2{font:700 20px/1.3 Sora,Inter,system-ui,sans-serif;margin:0 0 10px;letter-spacing:-.01em}
+.legal h3{font:700 15px/1.3 Sora,Inter,system-ui,sans-serif;margin:16px 0 4px}
+.legal p{margin:0 0 10px;line-height:1.65}
+.legal ul{margin:0 0 10px;padding-inline-start:22px}
+.legal li{margin:0 0 8px;line-height:1.65}
+.legal table{width:100%;border-collapse:collapse;margin:4px 0 8px}
+.legal th,.legal td{text-align:start;vertical-align:top;padding:10px 8px;border-bottom:1px solid #E7DFCE;font-weight:400;line-height:1.55}
+.legal th{font-weight:700;width:42%}
+.legal a{color:inherit;text-decoration:underline}
+[dir="rtl"] .legal .eyebrow{letter-spacing:0}
+@media (max-width:640px){.legal h1{font-size:27px}.legal table{display:block;overflow-x:auto}}
+
+/* Narrow screens: each table row as a stacked card with its labels (24 Dec) */
+@media (max-width:640px){
+  .legal table{display:block;overflow:visible}
+  .legal table tr{display:block;border:1px solid #E7DFCE;border-radius:12px;padding:6px 14px;margin:0 0 12px;background:rgba(255,255,255,.35)}
+  .legal table tr:first-child{display:none}
+  .legal table td{display:block;width:auto;padding:8px 0;border-bottom:1px solid #EFE7D3}
+  .legal table td:last-child{border-bottom:0}
+  .legal table td::before{content:attr(data-label);display:block;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;opacity:.65;margin:0 0 2px}
+  [dir="rtl"] .legal table td::before{letter-spacing:0}
+}
