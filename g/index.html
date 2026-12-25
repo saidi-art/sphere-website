@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A gift of Sphere Plus</title>
+<meta name="claude:search" content="Gift landing page for a Sphere Wallet code: the Emerald gift card, the code with an outline Copy button, a brass Google Play button, three redeem steps and a QR code on desktop. Dark by default, light when the visitor's system is light.">
+<!-- /g/* rules: never indexed; the code never leaves this page in a referrer, a title, og tags or analytics. -->
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark light">
+<meta property="og:title" content="A gift of Sphere Plus">
+<meta property="og:description" content="You have 30 days of Plus.">
+<meta property="og:image" content="https://sphere.kubeai.info/wallet/og-gift.png">
+<link rel="icon" type="image/svg+xml" href="../assets/img/sphere-icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<!-- Words: the site's one master list (assets/lang), build-time static translation,
+     independent of the app. English fills any missing line. -->
+<script src="../assets/lang/manifest.js"></script>
+<script src="../assets/lang/en.js"></script>
+<script>
+/* Detect before first paint: ?lang= > remembered choice > browser languages.
+   Read-only here: visiting a gift link never changes the site's language choice. */
+window.__giftLang = (function(){
+  var known = window.SPHERE_LANG_NAMES || {};
+  var pick = null;
+  try { pick = new URLSearchParams(location.search).get("lang"); } catch(e){}
+  if (pick) pick = String(pick).toLowerCase().split("-")[0];
+  if (!pick || !known[pick]) { try { pick = window.localStorage.getItem("sphere-lang"); } catch(e){ pick = null; } }
+  if (!pick || !known[pick]) {
+    var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
+    pick = "en";
+    for (var i = 0; i < prefs.length; i++) {
+      var c = String(prefs[i] || "").toLowerCase().split("-")[0];
+      if (known[c]) { pick = c; break; }
+    }
+  }
+  document.documentElement.lang = pick;
+  document.documentElement.dir = (window.SPHERE_RTL && window.SPHERE_RTL[pick]) ? "rtl" : "ltr";
+  return pick;
+})();
+</script>
+<!-- Production: use the site's own font files (assets/fonts). These links are for the review copy only. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/latin-800.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/sora@5/latin-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5/latin-700.css">
+<style>
+/* Tokens from the 17 Dec addendum. Dark is the default; the visitor's light setting switches to light. */
+:root{
+  --ground:#101013; --ink:#F3E7CB; --ink2:rgba(243,231,203,.72); --ink3:rgba(243,231,203,.5); --line:rgba(243,231,203,.12);
+  --codebg:rgba(201,164,92,.10); --outline:#C9A45C; --gold:#E0B865; --sage:#9BD6A7;
+  --brass:linear-gradient(180deg,#F2D28A 0%,#D4A955 55%,#B88A3C 100%); --onbrass:#16130C;
+  --cardshadow:0 18px 40px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.12);
+  --sans:Inter,system-ui,sans-serif; --head:Sora,Inter,system-ui,sans-serif; --mono:"JetBrains Mono","DejaVu Sans Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+@media (prefers-color-scheme:light){:root[data-theme="auto"]{
+  --ground:#F9F6F0; --ink:#191919; --ink2:rgba(25,25,25,.70); --ink3:rgba(25,25,25,.52); --line:rgba(25,25,25,.12);
+  --codebg:rgba(138,106,44,.08); --outline:#8A6A2C; --gold:#7A5C22; --sage:#2E7D4F; --cardshadow:0 18px 40px rgba(60,40,10,.22),0 2px 6px rgba(0,0,0,.10); color-scheme:light}}
+:root[data-theme="light"]{
+  --ground:#F9F6F0; --ink:#191919; --ink2:rgba(25,25,25,.70); --ink3:rgba(25,25,25,.52); --line:rgba(25,25,25,.12);
+  --codebg:rgba(138,106,44,.08); --outline:#8A6A2C; --gold:#7A5C22; --sage:#2E7D4F; --cardshadow:0 18px 40px rgba(60,40,10,.22),0 2px 6px rgba(0,0,0,.10); color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--ground);color:var(--ink)}
+body{font:400 16px/24px var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--outline);outline-offset:3px;border-radius:8px}
+.page{max-width:1280px;margin:0 auto;padding:20px 22px 36px;display:flex;flex-direction:column;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;font:700 18px/24px var(--head);text-decoration:none;align-self:flex-start}
+.orb{width:26px;height:26px;border-radius:50%;flex:none;background:radial-gradient(circle at 50% 42%,#1F9464 0%,#0F6442 55%,#07381F 100%);box-shadow:0 0 0 1.2px #C99A48}
+h1{margin:0;font:700 30px/36px var(--head)}
+.lead{margin:10px 0 0;color:var(--ink2)}
+.main{display:flex;flex-direction:column;gap:22px}
+.text{display:flex;flex-direction:column;gap:22px}
+.cardwrap{display:flex;justify-content:center;margin:4px 0 6px}
+.tilt{transform:rotate(-2deg)}
+[dir="rtl"] .tilt{transform:rotate(2deg)}
+/* Real RTL translations inherit the page direction; Latin product names
+   (Sphere, Google Play) embed correctly via the bidi algorithm. Do not use
+   unicode-bidi:plaintext here: a string starting with "Sphere" would take an
+   LTR base direction and its sentences would render in reverse order. */
+/* the code */
+.codebox{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 12px 12px 18px;border-radius:18px;background:var(--codebg);box-shadow:inset 0 0 0 1px var(--line);direction:ltr}
+.code{font:700 22px/28px var(--mono);letter-spacing:.08em;white-space:nowrap}
+.copy{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:0;background:transparent;box-shadow:inset 0 0 0 1.5px var(--outline);color:var(--gold);font:700 15px/20px var(--sans);display:flex;align-items:center;gap:8px;cursor:pointer}
+.copy svg{width:18px;height:18px}
+.copy .ok{color:var(--sage)}
+.lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* actions */
+.play{min-height:54px;border-radius:27px;background:var(--brass);color:var(--onbrass);font:800 17px/22px var(--sans);display:flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:0 22px}
+.play svg{width:20px;height:20px;flex:none}
+.soon{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:18px;box-shadow:inset 0 0 0 1.5px var(--outline);color:var(--ink)}
+.soon svg{flex:none;width:22px;height:22px;color:var(--gold);margin-top:1px}
+.qr{display:none;align-items:center;gap:16px;padding:14px;border-radius:18px;box-shadow:inset 0 0 0 1px var(--line)}
+.qr canvas,.qr img{width:104px;height:104px;flex:none;image-rendering:pixelated;border-radius:6px}
+.qr span{font-size:15px;line-height:22px;color:var(--ink2)}
+.qr b{color:var(--ink)}
+/* steps */
+ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+li{display:flex;gap:14px;align-items:flex-start}
+.n{flex:none;width:28px;height:28px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--outline);color:var(--gold);font:700 14px/28px var(--head);text-align:center}
+li span:last-child{color:var(--ink2)}
+li b{color:var(--ink);font-weight:700}
+.fine{margin:0;font-size:14px;line-height:21px;color:var(--ink3)}
+.rule{height:1px;background:var(--line)}
+.foot{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;line-height:20px;color:var(--ink3)}
+.foot a{color:var(--ink3);text-decoration:underline;text-underline-offset:3px}
+.hidden{display:none!important}
+/* desktop: two columns, card on the right, QR shown (G4/G5) */
+@media (min-width:900px){
+  .page{padding:36px 96px;gap:44px}
+  .main{display:grid;grid-template-columns:minmax(0,560px) auto;grid-template-areas:"head card" "text card";column-gap:96px;row-gap:22px;align-items:start}
+  .head{grid-area:head;display:flex;flex-direction:column;gap:22px}
+  .text{grid-area:text}
+  .rule{display:none}
+  h1{font-size:44px;line-height:52px}
+  .lead{font-size:18px;line-height:27px;margin-top:0}
+  .cardwrap{grid-area:card;align-self:center;padding-inline-end:20px;margin:0}
+  .tilt{transform:rotate(-3deg)}
+  [dir="rtl"] .tilt{transform:rotate(3deg)}
+  .play{max-width:360px}
+  .qr{display:flex}
+  .foot{margin-top:-8px}
+}
+/* the Emerald card, from the app design board (live HTML so its words translate) */
+.card{position:relative;overflow:hidden;width:260px;height:325px;border-radius:26px;background:linear-gradient(180deg,#0F3A2B 0%,#0B2A1F 60%);box-shadow:var(--cardshadow),inset 0 0 0 1px rgba(255,255,255,.08);color:#F3E7CB;font-family:var(--sans)}
+@media (min-width:900px){.card{width:340px;height:425px}}
+.card svg{position:absolute;inset:0;width:100%;height:100%}
+.card .top{position:absolute;left:22px;right:22px;top:18px;display:flex;align-items:center;font:700 15px/20px var(--head);gap:7px;direction:ltr}
+.card .top i{width:9px;height:9px;border-radius:50%;background:#C9A45C}
+.card .glow{position:absolute;left:50%;top:150px;width:210px;height:170px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(ellipse at 50% 50%,rgba(255,200,110,.32) 0%,rgba(0,0,0,0) 66%)}
+.card .jewel{position:absolute;left:50%;top:150px;width:112px;height:112px;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(circle at 50% 82%,rgba(255,228,165,.9) 0%,rgba(242,192,100,.45) 15%,rgba(242,192,100,0) 36%),radial-gradient(circle at 34% 24%,rgba(200,245,220,.85) 0%,rgba(200,245,220,0) 22%),radial-gradient(circle at 50% 42%,#1F9464 0%,#0F6442 55%,#07381F 100%);
+  box-shadow:0 0 0 2px #C99A48,0 14px 30px rgba(0,0,0,.30),inset 0 -6px 12px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;font:400 54px/1 Georgia,"Times New Roman",serif;color:#E9C97A;text-shadow:0 1px 1px rgba(0,0,0,.35)}
+
+.card .bot{position:absolute;left:22px;right:22px;bottom:20px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center}
+.card .offer{font:700 20px/26px var(--head)}
+.card .pill{border-radius:14px;padding:7px 14px;background:rgba(201,164,92,.14);box-shadow:inset 0 0 0 1px #C9A45C;font:700 17px/22px var(--mono);letter-spacing:.08em;direction:ltr}
+.card .small{font-size:12px;line-height:16px;color:#C9B98F;letter-spacing:.02em}
+/* Urdu (Nastaliq) needs much taller line-height than the Latin/Arabic defaults,
+   otherwise ascenders/descenders crowd and overlap. */
+html[lang="ur"] body{line-height:32px}
+html[lang="ur"] h1{line-height:1.9}
+html[lang="ur"] .lead,html[lang="ur"] li,html[lang="ur"] .soon{line-height:32px}
+html[lang="ur"] .qr span{line-height:30px}
+html[lang="ur"] .fine{line-height:28px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="page">
+  <a class="brand" href="../"><span class="orb" aria-hidden="true"></span><span dir="ltr">Sphere</span></a>
+
+  <!-- Gift view (G1–G5) -->
+  <main class="main hidden" id="gift">
+    <div class="head"><h1 data-s="title"></h1><p class="lead" data-s="lead"></p></div>
+    <div class="cardwrap"><div class="tilt"><div class="card" role="img" data-sa="aria-label:card_alt">
+      <svg aria-hidden="true" viewBox="0 0 260 325" preserveAspectRatio="xMidYMid slice" id="rings"></svg>
+      <div class="top"><i></i>Sphere</div>
+      <div class="glow" aria-hidden="true"></div>
+      <div class="jewel" aria-hidden="true">+</div>
+      <div class="bot"><div class="offer" data-s="card_offer"></div><div class="pill" data-code></div><div class="small"><span data-s="card_nocard"></span> · <span dir="ltr">sphere.kubeai.info</span></div></div>
+    </div></div></div>
+
+    <div class="text">
+
+      <div class="codebox">
+        <span class="lbl" data-s="code_label"></span>
+        <span class="code" data-code></span>
+        <button class="copy" type="button" id="copy"></button>
+      </div>
+      <span class="lbl" id="copyStatus" role="status" aria-live="polite"></span>
+
+      <a class="play" id="play" href="#"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5v17l9.2-8.5z" fill="currentColor" opacity=".85"/><path d="M4 3.5l12 6.9-2.8 2.6z" fill="currentColor"/><path d="M4 20.5l12-6.9-2.8-2.6z" fill="currentColor" opacity=".7"/><path d="M16 10.4l3.6 2.1-3.6 2.1-2.8-2.1z" fill="currentColor"/></svg><span data-s="play"></span></a>
+      <p class="soon hidden" id="soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".6" fill="currentColor"/></svg><span data-s="soon"></span></p>
+
+      <div class="qr" id="qr"><canvas id="qrc" width="116" height="116" role="img" data-sa="aria-label:qr_alt"></canvas><span><b data-s="qr_title"></b><br><span id="qrBody"></span></span></div>
+
+      <ol>
+        <li><span class="n">1</span><span><b data-s="step1_b"></b> <span data-s="step1"></span></span></li>
+        <li><span class="n">2</span><span><b data-s="step2_b"></b> <span data-s="step2"></span></span></li>
+        <li><span class="n">3</span><span><b data-s="step3_b"></b> <span data-s="step3"></span></span></li>
+      </ol>
+      <p class="fine" data-s="fine"></p>
+      <div class="rule"></div>
+      <div class="foot"><a href="../privacy/" data-s="privacy"></a><a href="#" id="already" data-s="already"></a></div>
+    </div>
+  </main>
+
+  <!-- Missing code (G6) -->
+  <main class="text hidden" id="missing" style="max-width:560px">
+    <h1 style="margin-top:24px" data-s="missing_title"></h1>
+    <p class="lead" style="margin:0" data-s="missing_body"></p>
+    <a class="play" id="play2" href="#"><span data-s="play"></span></a>
+    <p class="soon hidden" id="soon2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5"/><circle cx="12" cy="8" r=".6" fill="currentColor"/></svg><span data-s="soon"></span></p>
+    <div class="rule"></div>
+    <div class="foot"><a href="../privacy/" data-s="privacy"></a></div>
+  </main>
+</div>
+
+<script src="qr.min.js"></script>
+<script>
+{
+/* ---- Config: owner decisions. Change them here only. ---- */
+const CFG = {
+  packageId: "app.scrollrsi.sphere",
+  playLive: false,   // false until the Play listing is public (settled 17 Dec)
+  prefix: "SPHR",
+  alphabet: "ABCDEFGHJKMNPQRSTUVWXYZ23456789"  // no 0, O, 1, I, L
+};
+
+/* ---- Words: gift_* keys in the master list. English fills any missing line.
+   The gift/missing views stay hidden until words are in, so there is no flash
+   of the wrong language; on load failure the page renders in English. ---- */
+const LANG_BASE = "../assets/lang/";
+let STR = (window.SPHERE_STRINGS && window.SPHERE_STRINGS.en) || {};
+const t = k => { const v = STR["gift_" + k]; return (v && String(v).trim()) ? v
+  : ((window.SPHERE_STRINGS.en || {})["gift_" + k] || ""); };
+function renderWords() {
+  document.querySelectorAll("[data-s]").forEach(e => e.textContent = t(e.dataset.s));
+  document.querySelectorAll("[data-sa]").forEach(e => { const [a, k] = e.dataset.sa.split(":"); e.setAttribute(a, t(k)); });
+  document.title = t("page_title");  /* never the code */
+}
+if (window.SPHERE_LOAD_LANG) {
+  window.SPHERE_LOAD_LANG(window.__giftLang || "en", LANG_BASE, ok => {
+    if (ok && window.SPHERE_STRINGS[window.__giftLang]) STR = window.SPHERE_STRINGS[window.__giftLang];
+    renderWords();
+    init();
+  });
+} else { renderWords(); init(); }
+function init() {
+
+/* ---- Review copy only: ?theme=, ?dir=, ?state=. Production drops this block. ---- */
+const q = new URLSearchParams(location.search);
+if (q.get("theme")) document.documentElement.dataset.theme = q.get("theme");
+if (q.get("dir") === "rtl") document.documentElement.dir = "rtl";
+if (q.get("state") === "live") CFG.playLive = true;
+
+/* ---- The code: from /g/<code>, accepted with or without dashes, any case.
+   The order matters: the review sheet and the staging host pass the code as ?code=,
+   so the query is read before the path. ---- */
+const re = new RegExp("^" + CFG.prefix + "([" + CFG.alphabet + "]{3})([" + CFG.alphabet + "]{3})$");
+function normalize(raw) {
+  let s = String(raw || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  const m = s.match(re); return m ? CFG.prefix + "-" + m[1] + "-" + m[2] : null;
+}
+function rawFromLocation() {
+  if (q.get("code") !== null) return q.get("code");
+  if (location.hash.length > 1) return decodeURIComponent(location.hash.slice(1));
+  const m = location.pathname.match(/\/g\/([^/?#]*)/);
+  return m ? decodeURIComponent(m[1]) : "";
+}
+const code = normalize(rawFromLocation());
+const playUrl = c => "https://play.google.com/store/apps/details?id=" + CFG.packageId + (c ? "&referrer=" + encodeURIComponent("code=" + c) : "");
+/* This page's own address, derived from where it is served, so the link and the QR are
+   correct on the staging host (codes ride as ?code= there) and on the live site (/g/<code>). */
+const onSite = /(^|\.)kubeai\.info$/.test(location.hostname);
+const pageUrl = c => {
+  if (!onSite) return "index.html#" + String(c).replace(/-/g, "");
+  const base = location.pathname.replace(/\/(wallet\/?|g\/.*)$/, "/") || "/";
+  return location.origin + base + "g/" + (base === "/" ? c : "?code=" + encodeURIComponent(c));
+};
+
+if (!code) {
+  document.getElementById("missing").classList.remove("hidden");
+  document.getElementById("play2").href = playUrl(null);
+  if (!CFG.playLive) { document.getElementById("play2").classList.add("hidden"); document.getElementById("soon2").classList.remove("hidden"); }
+} else {
+  document.getElementById("gift").classList.remove("hidden");
+  document.querySelectorAll("[data-code]").forEach(e => e.textContent = code);
+  document.getElementById("play").href = playUrl(code);
+  document.getElementById("already").href = pageUrl(code);
+  document.getElementById("qrBody").textContent = t(CFG.playLive ? "qr_body" : "qr_body_soon");
+  if (!CFG.playLive) { document.getElementById("play").classList.add("hidden"); document.getElementById("soon").classList.remove("hidden"); }
+
+  /* engraved rings, as on the Emerald card */
+  let h = ""; for (let r = 70; r <= 252; r += 14) h += `<circle cx="130" cy="150" r="${r}" fill="none" stroke="rgba(201,164,92,.20)" stroke-width="1"/>`;
+  document.getElementById("rings").innerHTML = h;
+
+  /* Copy: outline button, "✓ Copied" for 2 seconds */
+  const btn = document.getElementById("copy"), status = document.getElementById("copyStatus");
+  const icon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2.5"/><path d="M16 8V5.5A1.5 1.5 0 0 0 14.5 4h-9A1.5 1.5 0 0 0 4 5.5v9A1.5 1.5 0 0 0 5.5 16H8"/></svg>';
+  const label = (ok) => { btn.innerHTML = ok ? '<span class="ok" aria-hidden="true">&#10003;</span>' : icon; btn.append(" " + t(ok ? "copied" : "copy")); };
+  label(false);
+  let timer;
+  btn.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(code); label(true); status.textContent = t("copied");
+      clearTimeout(timer); timer = setTimeout(() => { label(false); status.textContent = ""; }, 2000);
+    } catch (e) {
+      const r = document.createRange(); r.selectNodeContents(document.querySelector(".code")); getSelection().removeAllRanges(); getSelection().addRange(r);
+      status.textContent = t("copy_failed");
+    }
+  });
+
+  /* QR of this page's own address, drawn on the page; nothing is sent anywhere */
+  try {
+    const qr = qrcode(0, "M"); qr.addData(pageUrl(code)); qr.make();
+    const n = qr.getModuleCount(), quiet = 2, cell = Math.floor(116 / (n + quiet * 2));
+    const c = document.getElementById("qrc"), size = cell * (n + quiet * 2); c.width = c.height = size;
+    const x = c.getContext("2d"); const cs = getComputedStyle(document.documentElement);
+    x.fillStyle = "#F3E7CB"; x.fillRect(0, 0, size, size);         // light quiet zone in both themes, so phones read it
+    x.fillStyle = "#101013";
+    for (let r = 0; r < n; r++) for (let k = 0; k < n; k++) if (qr.isDark(r, k)) x.fillRect((k + quiet) * cell, (r + quiet) * cell, cell, cell);
+  } catch (e) { document.getElementById("qr").classList.add("hidden"); }
+}
+}
+}
+</script>
+</body>
+</html>
