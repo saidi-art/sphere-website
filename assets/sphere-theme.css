@@ -1,0 +1,118 @@
+/* Sphere website theme: the app's own colours (Theme.kt, SphereInk.kt, SphereSettingsActivity.kt, 0.11.7).
+   Load last, after home.css, legal.css and wallet.css. Needs sphere-day.js for the daily colour; the fallbacks are 22 December's.
+   Reference build: fold these values into the site's own stylesheets if you prefer. */
+
+/* Day */
+:root,.hero-phone:not(.night),.settings-phone:not(.night){
+  --bg:#F9F6F0;--bg2:#F9F6F0;--card:#FFFFFF;--ink:#191919;--muted:#5F5A52;--line:#E8E3DA;--control:#CFC9BF;--off:#D9D4CA;--quiet:#F1EDE5;
+  --btn:#191919;--btn-ink:#F9F6F0;--s1:var(--day-light,#ffc1da);--s2:var(--day-body,#f86fb0);--s3:var(--day-shadow,#a33f7c);--fill:var(--s2);
+  --soft:var(--day-soft,#fbb7d7);--on-soft:#191919;--accent:var(--day-text,#a24773);--initial:var(--day-initial,#661e42);--casing:0px;
+  --m1:var(--day-mini-light,#e2fcf3);--m2:var(--day-mini-body,#70dbbd);--m3:var(--day-mini-shadow,#3aab8e);--shadow:0 13px 34px rgba(25,25,25,.10);
+  --gold:var(--line);--gold-deep:var(--muted);--gold-soft:var(--soft);--teal:var(--muted);--teal-soft:var(--quiet);
+  --plan:#0E3A2B;--brass:#C9A45C;--brass-ink:#231B0E;--cream:#F3E7CB;--radius:18px}
+/* Night desk: dark-mode visitors, and the phone demos whenever they show Night desk */
+@media (prefers-color-scheme:dark){:root{
+  --bg:#121614;--bg2:#121614;--card:#1C1F1C;--ink:#F3E7CB;--muted:#B4AB97;--line:#2A2D2A;--control:#C9A45C;--off:#3A3D38;--quiet:#252925;
+  --btn:#C9A45C;--btn-ink:#231B0E;--s1:#1C8A5C;--s2:#0E5E3E;--s3:#06331F;--fill:#C9A45C;
+  --soft:#C9A45C;--on-soft:#231B0E;--accent:#E0B865;--initial:#E0B865;--casing:1.5px;
+  --m1:#FFF1CC;--m2:#E0B865;--m3:#A57A33;--shadow:0 13px 34px rgba(0,0,0,.4);
+  --gold:var(--line);--gold-deep:var(--muted);--gold-soft:var(--soft);--teal:var(--muted);--teal-soft:var(--quiet)}}
+.hero-phone.night,.settings-phone.night{
+  --bg:#121614;--bg2:#121614;--card:#1C1F1C;--ink:#F3E7CB;--muted:#B4AB97;--line:#2A2D2A;--control:#C9A45C;--off:#3A3D38;--quiet:#252925;
+  --btn:#C9A45C;--btn-ink:#231B0E;--s1:#1C8A5C;--s2:#0E5E3E;--s3:#06331F;--fill:#C9A45C;
+  --soft:#C9A45C;--on-soft:#231B0E;--accent:#E0B865;--initial:#E0B865;--casing:1.5px;
+  --m1:#FFF1CC;--m2:#E0B865;--m3:#A57A33;--shadow:0 13px 34px rgba(0,0,0,.4);
+  --gold:var(--line);--gold-deep:var(--muted);--gold-soft:var(--soft);--teal:var(--muted);--teal-soft:var(--quiet)}
+
+html{color-scheme:light dark}
+body{font-family:"Inter","IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg)}
+header{background:color-mix(in srgb,var(--bg) 92%,transparent)}
+section.alt{background:var(--bg);border-block:1px solid var(--line)}
+/* one sphere, everywhere */
+.orb,.day-sphere,.real-sphere,.set-sphere,.tap-dot,.hero-phone.night .day-sphere,.settings-phone.night .set-sphere{
+  background:radial-gradient(circle at 34% 28%,var(--s1) 0%,var(--s2) 48%,var(--s3) 115%);
+  box-shadow:0 6px 18px color-mix(in srgb,var(--s2) 45%,transparent),inset 0 -4px 9px rgba(0,0,0,.14),0 0 0 var(--casing) #B68A3E}
+.day-sphere::after,.real-sphere::after,.set-sphere::after,.hero-phone.night .day-sphere::after,.settings-phone.night .set-sphere::after{color:var(--initial)}
+.stage .glow,.frame-zone .glow,.hero-phone.night .stage .glow{background:radial-gradient(circle,color-mix(in srgb,var(--s2) 34%,transparent),transparent 68%)}
+.peach-oval,.framing-card .mini-oval,.hero-phone.night .peach-oval{color:#191919;background:radial-gradient(ellipse at 32% 24%,var(--m1) 0%,var(--m2) 45%,var(--m3) 115%);
+  box-shadow:0 4px 10px color-mix(in srgb,var(--m2) 35%,transparent),inset 0 -3px 6px rgba(0,0,0,.12)}
+.mini-btn[aria-pressed="true"] .peach-oval{box-shadow:0 0 0 2.5px #fff,0 0 0 4.5px var(--m2)}
+/* type and controls */
+h1 .accent{color:inherit}
+.eyebrow{letter-spacing:0;text-transform:none;color:var(--muted)}
+.btn,.accept-copy{border-radius:26px;background:var(--btn);color:var(--btn-ink)}
+.lang-menu-btn{border-color:var(--control)} .nav-link[aria-current="page"]{background:transparent;text-decoration:underline;text-underline-offset:6px}
+.actual-cap,.variants-fig figcaption,.try,.cap-status-line{color:var(--muted);font-weight:500}
+.mode,.speed-line,.capture-card,.card,.step{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:none}
+.mode[aria-pressed="true"]{border:2px solid var(--accent);box-shadow:none}
+.step .n{background:transparent;border:1.5px solid var(--control);color:var(--ink)}
+.consent::before,.cloud-card li::before,.cloud-card.cloud li::before{background:var(--control)}
+.tag,.capture-card .cap-tag{letter-spacing:0;text-transform:none} .tag{background:var(--teal-soft)}
+.cloud-card .card-icon,.cloud-card.cloud .card-icon{background:var(--teal-soft)} .card-icon svg{stroke:var(--ink)}
+.tree svg path{fill:var(--teal-soft);stroke:var(--muted);stroke-width:1.2} .tree .warn{color:var(--ink)}
+.sort-row .chip{background:var(--card)} .sort-row .chip.dest{background:var(--soft);border-color:transparent;color:var(--on-soft)}
+.switch{background:var(--off);border-color:var(--off)} .switch::after{background:#fff} .switch[aria-checked="true"]{background:var(--fill);border-color:var(--fill)}
+.join-panel{background:var(--plan);color:var(--cream);border-radius:28px} .join-panel h2{color:var(--cream)} .join-panel .lead{color:#C9C7AC}
+/* phone demos follow the real screens */
+.phone{background:#191919}
+.hero-phone .screen,.chat-head{background:var(--card);color:var(--ink)} .chat-head{border-color:var(--line)}
+.msg,.hero-phone.night .msg{background:var(--card);border-color:var(--line);color:var(--ink)} .msg.me,.hero-phone.night .msg.me{background:var(--teal-soft);border-color:var(--line)}
+.msg b,.msg.me b{color:var(--muted)} .avatar{background:var(--control);color:#191919}
+.hero-status{background:var(--card);border-color:var(--line);color:var(--ink);box-shadow:var(--shadow)} .hero-status small{color:var(--muted)}
+.framing-card{background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--line),var(--shadow)} .framing-card textarea,.pips .len-name{color:var(--ink)}
+.pips i{background:var(--off)} .pips i.done,.pips i.current{background:var(--ink)}
+.vc-card{background:var(--card)!important;color:var(--ink)!important} .vc-sub,.vc-text small{color:var(--muted)!important} .vc-title,.vc-text b{color:var(--ink)!important}
+.vc-radio.vc-sel{border-color:var(--accent)!important;background:radial-gradient(circle,var(--accent) 0 45%,transparent 50%)!important} .vc-radio.vc-sel::after{background:var(--accent)!important} .vc-done{color:var(--accent)!important}
+.settings-phone .screen{background:var(--bg);color:var(--ink)} .set-head h3{font-family:"Sora",sans-serif;font-weight:700;font-size:26px}
+.set-card,.account-btns button,.settings-phone.night .set-card,.settings-phone.night .account-btns button{background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.set-card{border-radius:18px} .account-btns button{border-radius:16px;min-height:54px;font-size:12.5px}
+.set-row,.set-row svg{color:var(--ink)} .set-row + .set-row{border-color:var(--line)} .set-row small,.set-row .row-val,.set-foot{color:var(--muted)}
+.theme-pills button{background:transparent;border-color:var(--control);color:var(--ink)}
+.theme-pills button[aria-pressed="true"]{background:var(--soft);border-color:var(--soft);color:var(--on-soft)}
+.set-toggle[aria-checked="true"],.settings-phone.night .set-toggle[aria-checked="true"]{background:var(--fill)} .free-card{background:var(--plan);color:var(--cream);border-radius:20px}
+.free-top b{color:var(--cream);font-family:"Sora",sans-serif} .free-bar i,.get-plus{background:var(--brass)} .get-plus{color:var(--brass-ink)} .have-code{color:#E0B865}
+.account-btns .count-badge{background:var(--brass);color:var(--brass-ink)} .set-links a{color:var(--accent)}
+
+@media (max-width:860px){.bar nav a.nav-link[href*="wallet"]{display:inline-block}}
+
+/* night phone demos: the app's near-black, not brown */
+.hero-phone.night .screen,.settings-phone.night .screen{background:var(--bg);color:var(--ink)}
+.hero-phone.night .chat-head,.hero-phone.night .hero-status{background:var(--card);border-color:var(--line);color:var(--ink)}
+.hero-phone.night .chat-head small,.hero-phone.night .statusbar,.hero-phone.night .hero-status small,.settings-phone.night .row-val,.settings-phone.night .set-foot,.settings-phone.night .set-row small{color:var(--muted)}
+.settings-phone.night .theme-pills button{background:transparent;border-color:var(--control);color:var(--ink)}
+.settings-phone.night .theme-pills button[aria-pressed="true"]{background:var(--soft);color:var(--on-soft)}
+.settings-phone.night .set-row,.settings-phone.night .account-btns button{color:var(--ink)}
+.settings-phone.night .set-row + .set-row{border-color:var(--line)}
+.settings-phone.night .account-btns .count-badge{background:var(--brass);color:var(--brass-ink)}
+.phone{border:1px solid var(--control)}
+.vc-radio{border-color:var(--muted)!important} .vc-actions span:first-child{color:var(--muted)!important}
+
+/* framing variants: a small mention, text and card side by side */
+@media (min-width:861px){.variants-block{grid-template-columns:minmax(0,440px) 300px;justify-content:start;gap:56px}}
+
+/* Wallet page */
+.wv{--wpanel:#FFFFFF;--wem:#191919;--wbrass:#5F5A52;--wink2:#5F5A52;--wsoft:#F1EDE5;--wbg2:#F1EDE5;--wline:#E8E3DA}
+.wv.night{--wbg:#121614;--wbg2:#252925;--wpanel:#1C1F1C;--wink2:#B4AB97;--wbrass:#E0B865;--wbtn:#C9A45C;--wbtnink:#231B0E;--wline:#2A2D2A;--wsoft:#252925}
+.wv .eyebrow{letter-spacing:0;text-transform:none;font-weight:600}
+.wv:not(.night) :is(.wholder-back,.wpocket,.wholder-front){background:linear-gradient(180deg,color-mix(in srgb,var(--s2) 20%,#fff),color-mix(in srgb,var(--s2) 30%,#fff))}
+.wv:not(.night) .wpocket::after,.wv:not(.night) .wholder-front i{border-color:var(--accent)} .wv:not(.night) .wstamp{color:var(--accent)}
+.wv:not(.night) .wholder-back{box-shadow:0 22px 44px rgba(25,25,25,.16)} .wv:not(.night) :is(.wpocket,.wholder-front){box-shadow:0 -4px 12px rgba(25,25,25,.12)}
+.m-switch .sw{background:var(--fill)}
+
+/* Privacy and deletion pages */
+.legal .eyebrow{color:var(--muted);letter-spacing:0;text-transform:none} .legal .updated{color:var(--muted)}
+.legal .inapp{background:var(--card);border-color:var(--line)} .legal th,.legal td{border-color:var(--line)}
+.set-row .chev{color:var(--muted)}
+
+/* sphere menu tools by day */
+.hero-phone:not(.night) .menu-capture .menu-oval{color:#191919;background:radial-gradient(ellipse at 32% 24%,var(--day-rescue-light),var(--day-rescue-body) 45%,var(--day-rescue-shadow) 115%)}
+.hero-phone:not(.night) .menu-rec .menu-oval{color:#191919;background:radial-gradient(ellipse at 32% 24%,var(--day-rec-light),var(--day-rec-body) 45%,var(--day-rec-shadow) 115%)}
+.hero-phone:not(.night) .menu-scroll .menu-oval{color:#191919;background:radial-gradient(ellipse at 32% 24%,var(--day-scroll-light),var(--day-scroll-body) 45%,var(--day-scroll-shadow) 115%)}
+
+/* Hand fixes from colour brief (23 Dec) */
+/* Hero demo: Text/Open labels clear of chat text */
+.mini-text .mini-label{inset-inline-end:auto;inset-inline-start:60px}
+.mini-open .mini-label{inset-inline-end:auto;inset-inline-start:60px;top:auto;bottom:-14px;transform:none}
+.account-btns button svg{flex:none;width:16px;height:16px}
+.free-bar i{width:70%}
+.lang-menu-btn,.theme-pills button,.seg button,.capture-bar button{min-height:44px}
