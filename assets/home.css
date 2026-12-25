@@ -821,6 +821,7 @@
 /* Play button (internal testing build) */
 .play-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:14px 0 0}
 .play-btn{display:inline-flex;align-items:center;justify-content:center;max-width:100%;white-space:normal;text-align:center;text-decoration:none}
+  .join-panel .play-row{display:flex;justify-content:center;text-align:center}
 .play-note{font-size:.8rem;color:var(--muted)}
 
   /* Framing variants block */
