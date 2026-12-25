@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sphere Wallet: five gifts, ready to give</title>
+<meta name="description" content="The first time you open the Wallet, your account gets five gift cards with SPHR codes, no refill. Each card gives one friend 30 days of Plus.">
+<link rel="canonical" href="https://sphere.kubeai.info/wallet/">
+<link rel="icon" type="image/svg+xml" href="../assets/img/sphere-icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<meta property="og:title" content="Sphere Wallet">
+<meta property="og:image" content="https://sphere.kubeai.info/wallet/og-wallet.png">
+<meta property="og:description" content="Five gift cards with SPHR codes, no refill. Each card gives one friend 30 days of Plus.">
+<meta name="color-scheme" content="light dark">
+<script src="../assets/sphere-day.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Sora:wght@600;700;800&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/home.css">
+<link rel="stylesheet" href="../assets/wallet.css">
+<link rel="stylesheet" href="../assets/sphere-theme.css">
+</head>
+
+<header id="siteHeader">
+  <div class="wrap bar">
+    <a class="brand" href="../"><span class="orb" aria-hidden="true"></span>Sphere</a>
+    <nav>
+      <a class="nav-link" href="../" data-i18n="nav_home">Home</a>
+      <a class="nav-link" href="./" aria-current="page" data-i18n="nav_wallet">Wallet</a>
+      <a href="../privacy/" data-i18n="privacy">Privacy</a>
+      <div class="lang-menu-wrap">
+      <button type="button" class="lang-menu-btn" aria-haspopup="true" aria-expanded="false" aria-label="Languages"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a13.5 13.5 0 0 1 0 18"/><path d="M12 3a13.5 13.5 0 0 0 0 18"/></svg><span data-i18n="languagesLabel">Languages</span><span aria-hidden="true">▾</span></button>
+      <div class="lang-menu" hidden>
+      <p data-i18n="langMenuHead">Languages</p>
+      <button type="button" class="lang-item selected" data-menu-lang="en" data-lang-name="English"><span class="tick" aria-hidden="true">✓</span>English</button>
+      <button type="button" class="lang-item" data-menu-lang="fr" data-lang-name="Français"><span class="tick" aria-hidden="true">✓</span>Français</button>
+      <button type="button" class="lang-item" data-menu-lang="ar" data-lang-name="العربية"><span class="tick" aria-hidden="true">✓</span>العربية</button>
+      <button type="button" class="lang-item" data-menu-lang="es" data-lang-name="Español"><span class="tick" aria-hidden="true">✓</span>Español<span class="fb-tag" data-i18n="fallbackTag">English for now</span></button>
+      <button type="button" class="lang-item" data-menu-lang="de" data-lang-name="Deutsch"><span class="tick" aria-hidden="true">✓</span>Deutsch<span class="fb-tag" data-i18n="fallbackTag">English for now</span></button>
+      <button type="button" class="lang-item" data-menu-lang="hi" data-lang-name="हिन्दी"><span class="tick" aria-hidden="true">✓</span>हिन्दी<span class="fb-tag" data-i18n="fallbackTag">English for now</span></button>
+      <button type="button" class="lang-item" data-menu-lang="ja" data-lang-name="日本語"><span class="tick" aria-hidden="true">✓</span>日本語<span class="fb-tag" data-i18n="fallbackTag">English for now</span></button>
+      <p data-i18n="langMenuFoot">Pick a language. English fills any line not ready yet.</p>
+      </div></div>
+    </nav>
+  </div>
+</header>
+
+<main class="wv" id="walletView">
+    <section class="wv-hero"><div class="wrap">
+      <div class="fallback-note" data-fallback-note role="status" aria-live="polite" style="margin:18px 0">
+        <p><b data-fallback-title></b><span data-fallback-body></span></p>
+        <button type="button" data-fallback-close aria-label="Close">✕</button>
+      </div>
+      
+      <div class="wv-hero-grid">
+        <div class="wv-hero-text">
+          <div class="eyebrow" data-i18n="w_eyebrow">Wallet</div>
+          <h1 data-i18n="w_title">Five gifts, ready to give.</h1>
+          <p class="lead" data-i18n="w_lead">The first time you open the Wallet, your account gets five gift cards with SPHR codes — no refill. Each card gives one friend 30 days of Plus.</p>
+          <p class="muted" style="margin:0;font-weight:600" data-i18n="w_lead2">No card needed. Nothing renews.</p>
+          <div class="row"><a class="wbtn" href="#give"><span data-i18n="w_cta">How it works</span><span data-wicon="arrow" style="display:flex"></span></a></div>
+        </div>
+        <div class="wstage-wrap">
+          <div class="wstage" id="wstage" role="button" tabindex="0" aria-expanded="false">
+            <div class="wholder-back" aria-hidden="true"></div>
+            <div class="wpocket" style="top:40px;z-index:2" aria-hidden="true"></div>
+            <div class="wpocket" style="top:88px;z-index:4" aria-hidden="true"></div>
+            <div class="wpocket" style="top:136px;z-index:6" aria-hidden="true"></div>
+            <div class="wpocket" style="top:184px;z-index:8" aria-hidden="true"></div>
+            <div class="wholder-front" aria-hidden="true"><i></i><span class="wstamp">Y</span></div>
+          </div>
+          <div class="whint" id="whint" aria-live="polite"></div>
+          <p class="muted" style="text-align:center;font-size:13px" data-i18n="sample_label">Sample code — not redeemable</p>
+        </div>
+      </div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="eyebrow" data-i18n="w_eyebrow">Wallet</div>
+      <h2 style="margin-top:10px" data-i18n="set_title">Five cards. One set.</h2>
+      <p class="lead" data-i18n="set_body">Each card has its own design. You keep the set and give them one by one.</p>
+      <div class="wset" id="wset"></div>
+      <p class="muted" style="font-size:13px" data-i18n="sample_label">Sample code — not redeemable</p>
+    </div></section>
+
+    <section id="give"><div class="wrap">
+      <div class="eyebrow" data-i18n="give_eyebrow">Give a card</div>
+      <h2 style="margin-top:10px" data-i18n="give_title">Three taps to give.</h2>
+      <div class="wv-steps">
+        <div class="wv-step">
+          <div class="art"><div class="m-row"><div class="ic" data-wicon="wallet"></div><div class="tx"><b data-i18n="mock_wallet">Wallet</b><span data-i18n="mock_count">5 cards to give</span></div>
+            <div class="edges" aria-hidden="true"><i style="background:#0F3A2B"></i><i style="background:#3A2C16"></i><i style="background:#F2E1D6"></i><i style="background:#11313E"></i><i style="background:#E3DEF7"></i></div></div></div>
+          <div class="num">1</div><h3 data-i18n="give_1_t">Open the Wallet</h3><p class="muted" style="margin:0" data-i18n="give_1_b">In Sphere, open Settings → Gifts → Wallet. The five card edges show how many you have left.</p>
+        </div>
+        <div class="wv-step">
+          <div class="art" id="wart2"></div>
+          <div class="num">2</div><h3 data-i18n="give_2_t">Pick a card</h3><p class="muted" style="margin:0" data-i18n="give_2_b">Tap a card. It lifts out of the wallet.</p>
+        </div>
+        <div class="wv-step">
+          <div class="art"><div class="m-share"><div class="m-switch"><span data-i18n="mock_addname">Add my name</span><span class="sw" aria-hidden="true"></span></div><div class="m-btn" data-i18n="mock_share">Share card</div></div></div>
+          <div class="num">3</div><h3 data-i18n="give_3_t">Share it</h3><p class="muted" style="margin:0" data-i18n="give_3_b">Send it as an image to any chat. “Add my name” is drawn into the image only — never saved or sent.</p>
+        </div>
+      </div>
+      <p class="note"><span data-wicon="link" style="display:flex"></span><span data-i18n="give_note">The code and link are printed on the card, and the share carries the link on its own, with no caption.</span></p>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="eyebrow" data-i18n="friend_eyebrow">Your friend</div>
+      <h2 style="margin-top:10px" data-i18n="friend_title">What your friend does.</h2>
+      <ol class="wpath">
+        <li><span class="pi" data-wicon="link"></span><p data-i18n="friend_1">Opens the link on the card.</p></li>
+        <li><span class="pi" data-wicon="download"></span><p data-i18n="friend_2">Gets Sphere from Google Play.</p></li>
+        <li><span class="pi" data-wicon="person"></span><p data-i18n="friend_3">Signs in. The code is already filled in.</p></li>
+        <li><span class="pi" data-wicon="gift"></span><p data-i18n="friend_4">Taps Redeem. Plus starts for 30 days.</p></li>
+      </ol>
+      <p class="note"><span data-wicon="info" style="display:flex"></span><span data-i18n="friend_note">Plus ends by itself after 30 days. Your friend pays nothing.</span></p>
+    </div></section>
+
+    <section><div class="wrap given-grid">
+      <div class="given-card-wrap" id="givenCard"></div>
+      <div style="display:flex;flex-direction:column;gap:16px">
+        <div class="eyebrow" data-i18n="given_eyebrow">After</div>
+        <h2 data-i18n="given_title">You see that it was given. Not who.</h2>
+        <p class="lead" style="margin:0" data-i18n="given_body">When your friend redeems a card, it shows GIVEN · date and the code is struck through. You see only that it was given, and when — nothing about your friend.</p>
+      </div>
+    </div></section>
+
+    <section><div class="wrap">
+      <h2 data-i18n="rules_title">Good to know</h2>
+      <ul class="wrules">
+        <li><span data-wicon="once" style="display:flex"></span><span data-i18n="rule_once">Each card works once. If a friend cannot redeem it, the card stays unused and can be passed on.</span></li>
+        <li><span data-wicon="self" style="display:flex"></span><span data-i18n="rule_self">You cannot redeem your own card.</span></li>
+        <li><span data-wicon="plus" style="display:flex"></span><span data-i18n="rule_who">Any account without paid Plus that has not had a gift can redeem. One gift per account.</span></li>
+        <li><span data-wicon="cal" style="display:flex"></span><span data-i18n="rule_expire">A card you never give is quietly replaced in the same slot after 12 months — that is not a refill. A given card is never replaced.</span></li>
+        <li><span data-wicon="stack" style="display:flex"></span><span data-i18n="rule_refill">There is no refill. When all five cards are given, your Wallet says so.</span></li>
+        <li><span data-wicon="shield" style="display:flex"></span><span data-i18n="rule_play">These codes are Sphere's own. They are not Google Play codes.</span></li>
+      </ul>
+      <div class="wprivacy">
+        <h3 data-i18n="priv_title">Your privacy</h3>
+        <ul>
+          <li><span data-wicon="person" style="display:flex"></span><span data-i18n="priv_name">“Add my name” is drawn into the shared image only — never saved or sent. The share carries the link alone, with no caption.</span></li>
+          <li><span data-wicon="eye" style="display:flex"></span><span data-i18n="priv_seen">You only see “given” and the date — nothing about your friend.</span></li>
+          <li><span data-wicon="trash" style="display:flex"></span><span data-i18n="priv_delete">Deleting your account deletes all of its Wallet codes. A friend's running Plus is unaffected.</span></li>
+        </ul>
+        <a class="priv-link" href="../privacy/" data-i18n="priv_link">Read the privacy policy</a>
+      </div>
+    </div></section>
+
+    <section id="code"><div class="wrap whave">
+      <h2 data-i18n="have_title">Have a code?</h2>
+      <p class="muted" style="margin:0" data-i18n="have_body">Type it here — dashes, case and spaces do not matter. SPHR7K2Q9M works too.</p>
+      <form id="walletCodeForm" novalidate>
+        <input id="walletCodeIn" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="SPHR-7K2-Q9M" dir="ltr">
+        <button class="wbtn" type="submit" data-i18n="have_go">Continue</button>
+      </form>
+      <div class="werr" id="walletCodeErr" role="alert"></div>
+    </div></section>
+  </main>
+
+<div class="ov" id="cardOv" role="dialog" aria-modal="true" hidden>
+    <div class="big" id="ovCard"></div>
+    <p data-i18n="w_up_close">This is the image your friend receives.</p>
+    <button class="wbtn" type="button" id="ovClose" data-i18n="w_close">Close</button>
+  </div>
+<footer id="siteFooter">
+  <div class="wrap foot">
+    <a class="brand" href="../"><span class="orb" aria-hidden="true"></span>Sphere</a>
+    <a href="./" data-i18n="nav_wallet">Wallet</a>
+    <a href="../privacy/" data-i18n="privacy">Privacy</a>
+    <a href="../deletion/" data-i18n="deletion">Deletion</a>
+    <span data-i18n="byLine">Sphere by KubeAI</span>
+    <span class="spacer" data-i18n="trust">No ads · No analytics · No tracking</span>
+  </div>
+    <div class="wrap dev-note">
+    <p data-i18n="foot_contact">Questions? Yacine@kubeai.info</p>
+  </div>
+  </footer>
+<script src="../assets/lang/en.js"></script>
+<script src="../assets/lang/manifest.js"></script>
+<script src="../assets/cards.js"></script>
+<script src="../assets/wallet.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A gift of Sphere Plus</title>
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta property="og:title" content="A gift of Sphere Plus"><meta property="og:description" content="You have 30 days of Plus.">
+<meta property="og:image" content="https://sphere.kubeai.info/wallet/og-gift.png">
+</head><body>
+<script>
+/* GitHub Pages interim gift-link fallback.
+   GH Pages serves this file with HTTP 404 for /g/<code> (no rewrites available),
+   so chat-app previews are limited. For a true 200, host sphere.kubeai.info on
+   a rewrite-capable host (Cloudflare Pages / Netlify / Vercel) with rule:
+     /g/*  ->  /g/index.html  200
+   Until then: fetch the gift page and render it at the original URL, so the
+   code stays in the path and the page parses it itself. Only gift paths are
+   handled; everything else gets a plain 404. */
+(function(){
+  var m = location.pathname.match(/^\/(sphere-staging\/)?g\/([^\/?#]+)\/?$/);
+  if (!m) { document.body.innerHTML = "<h1>404</h1><p>Page not found.</p>"; document.title="404"; return; }
+  var base = m[1] ? "/sphere-staging/" : "/";
+  fetch(base + "g/index.html").then(function(r){ return r.text(); }).then(function(t){
+    t = t.replace(/\.\.\/assets\//g, base + "assets/")
+         .replace(/src="qr\.min\.js"/g, 'src="' + base + 'g/qr.min.js"')
+         .replace(/href="\.\.\/privacy\//g, 'href="' + base + 'privacy/')
+         .replace(/href="\.\.\/"/g, 'href="' + base + '"');
+    document.open(); document.write(t); document.close();
+  }).catch(function(){
+    location.replace(base + "g/?code=" + encodeURIComponent(decodeURIComponent(m[2])));
+  });
+})();
+</script>
+</body></html>

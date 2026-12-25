@@ -9,9 +9,16 @@
 <link rel="icon" type="image/png" href="../assets/img/favicon-32.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/css/sphere.css">
+<style>
+.lang-sw{display:inline-flex;gap:.35rem;align-items:center;margin-inline-start:.7rem;font-size:.85rem}
+.lang-sw a{text-decoration:none;padding:.08rem .5rem;border:1px solid currentColor;border-radius:999px;opacity:.85}
+.lang-sw .cur{opacity:.5}
+.lang-note{font-size:.72rem;opacity:.7;font-weight:400}
+</style>
 </head>
 <body class="legal">
-<nav class="top" style="max-width:680px;margin:0 auto;padding:24px 20px 0"><a href="../">Sphere</a> &nbsp;&middot;&nbsp; <a href="../privacy/">Privacy policy</a></nav>
+<nav class="top" style="max-width:680px;margin:0 auto;padding:24px 20px 0"><a href="../">Sphere</a> &nbsp;&middot;&nbsp; <a href="../privacy/">Privacy policy</a><div class="lang-sw" id="lang-sw"></div>
+  </nav>
 <main>
 <h1>Waiting-list privacy notice</h1>
 <p class="meta">Last updated: 29 October 2026</p>
@@ -29,10 +36,32 @@
 <p>A Google Sheet in KubeAI&rsquo;s Google account; Google is the processor.</p>
 
 <h2>How long</h2>
-<p>Deleted after the launch email, or sooner if you ask &ndash; email <a href="mailto:privacy@kubeai.info">privacy@kubeai.info</a>.</p>
+<p>Deleted after the launch email, or sooner if you ask &ndash; email <a href="mailto:Yacine@kubeai.info">Yacine@kubeai.info</a>.</p>
 
 <h2>Your rights</h2>
-<p>Access, correction, deletion, and complaint to the CNIL. You can withdraw your consent at any time by emailing <a href="mailto:privacy@kubeai.info">privacy@kubeai.info</a>; that doesn&rsquo;t affect anything sent before.</p>
+<p>Access, correction, deletion, and complaint to the CNIL. You can withdraw your consent at any time by emailing <a href="mailto:Yacine@kubeai.info">Yacine@kubeai.info</a>; that doesn&rsquo;t affect anything sent before.</p>
 </main>
+<script>
+(function(){
+  var L=['en','fr','ar'],CUR=document.documentElement.getAttribute('lang')||'en';
+  var m=location.pathname.match(/^(.*\/sphere-staging\/)(?:(fr|ar)\/)?(.*)$/);
+  if(!m)return;var root=m[1],rest=m[3],sw=document.getElementById('lang-sw');
+  function url(l){return root+(l==='en'?'':l+'/')+rest+location.search;}
+  function detect(){
+    var s=null;try{s=localStorage.getItem('sphere-lang');}catch(e){}
+    if(s&&L.indexOf(s)>0){location.replace(url(s));return;}
+    if(!s){var ls=navigator.languages||[navigator.language||''];
+      for(var i=0;i<ls.length;i++){var b=(ls[i]||'').slice(0,2).toLowerCase();
+        if(b==='fr'||b==='ar'){location.replace(url(b));return;}}}
+  }
+  if(CUR==='en'&&!m[2])detect();
+  if(sw){var lab={en:'EN',fr:'FR',ar:'\u0639'};
+    L.forEach(function(l){var a=document.createElement(l===CUR?'span':'a');
+      a.textContent=lab[l];
+      if(l===CUR){a.className='cur';a.setAttribute('aria-current','true');}
+      else{a.href=url(l);a.addEventListener('click',function(){try{localStorage.setItem('sphere-lang',l);}catch(e){}});}
+      sw.appendChild(a);sw.appendChild(document.createTextNode(' '));});}
+})();
+</script>
 </body>
 </html>

@@ -116,3 +116,14 @@ h1 .accent{color:inherit}
 .account-btns button svg{flex:none;width:16px;height:16px}
 .free-bar i{width:70%}
 .lang-menu-btn,.theme-pills button,.seg button,.capture-bar button{min-height:44px}
+
+/* Layout follow-up (24 Dec) */
+/* Open label: beside its button, clear of Share */
+.mini-open .mini-label{inset-inline-start:60px;inset-inline-end:auto;top:62%;bottom:auto;transform:translateY(-50%)}
+/* Longer translations: let the theme buttons and tiles size to their words */
+.theme-pills,.account-btns{gap:6px}
+.theme-pills button,.account-btns button{flex:1 1 auto;padding-inline:5px;gap:4px;font-size:12px}
+.account-btns button{flex-wrap:wrap;white-space:normal;overflow-wrap:anywhere;line-height:1.15;row-gap:2px}
+.theme-pills button svg,.account-btns button svg{width:14px;height:14px}
+/* German: the long word in the Capture heading fits a phone */
+@media (max-width:480px){html[lang="de"] h2{font-size:1.7rem}}
