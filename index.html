@@ -214,7 +214,7 @@
             <button type="button" class="btn small" id="confirmBtn" data-i18n="confirmBtn">Confirm</button>
             <span class="status-line" id="sortStatus" style="margin:0" aria-live="polite"></span>
           </div>
-          <p class="consent" data-i18n="sortingConsent">Sorting sends your captures' text to Sphere Cloud.</p>
+          <p class="consent" data-i18n="sortingConsent">Sorting sends your captures' text to Sphere Cloud. Sphere asks first.</p>
         </div>
       </div>
     </div>
@@ -265,18 +265,24 @@ Maya: Also, the keys go back on Friday.</p>
           <p data-i18n="variantsP">Pick an assistant in Settings: Student, DevOps, Personal or Manager. Sphere then focuses your prompts for that kind of work. Standard stays the default, and anything that doesn't fit is framed as usual.</p>
         </div>
         <figure class="variants-fig">
-          <div class="vc-card" role="img" data-i18n-aria="variantsAlt" aria-label="Framing variants card with five choices: Standard, Student assistant, DevOps assistant, Personal assistant and Manager assistant.">
+          <div class="vc-card" role="group" data-i18n-aria="vcTitle" aria-label="Framing variants">
             <div class="vc-title" data-i18n="vcTitle">Framing variants</div>
             <p class="vc-sub" data-i18n="vcSub">A variant focuses how Sphere frames your captures. Capture, sorting and folders work as always.</p>
-            <div class="vc-row"><span class="vc-radio vc-sel" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcStd">Standard</b><small data-i18n="vcStdD">For any capture, as today</small></span></div>
-            <div class="vc-row"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcStu">Student assistant</b><small data-i18n="vcStuD">Study material: folders become subjects, prompts break the topic down</small></span></div>
-            <div class="vc-row"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcDev">DevOps assistant</b><small data-i18n="vcDevD">Errors, logs and code: prompts aim at the fix</small></span></div>
-            <div class="vc-row"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcPer">Personal assistant</b><small data-i18n="vcPerD">Messages, bills and bookings: prompts sort out what to do</small></span></div>
-            <div class="vc-row"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcMgr">Manager assistant</b><small data-i18n="vcMgrD">Reports and proposals: prompts help you decide</small></span></div>
-            <div class="vc-actions"><span data-i18n="cancelLabel">Cancel</span><span class="vc-done" data-i18n="doneLabel">Done</span></div>
+            <button type="button" class="vc-row" data-variant="Std" aria-pressed="false"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcStd">Standard</b><small data-i18n="vcStdD">For any capture, as today</small></span></button>
+            <button type="button" class="vc-row" data-variant="Stu" aria-pressed="true"><span class="vc-radio vc-sel" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcStu">Student assistant</b><small data-i18n="vcStuD">Study material: folders become subjects, prompts break the topic down</small></span></button>
+            <button type="button" class="vc-row" data-variant="Dev" aria-pressed="false"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcDev">DevOps assistant</b><small data-i18n="vcDevD">Errors, logs and code: prompts aim at the fix</small></span></button>
+            <button type="button" class="vc-row" data-variant="Per" aria-pressed="false"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcPer">Personal assistant</b><small data-i18n="vcPerD">Messages, bills and bookings: prompts sort out what to do</small></span></button>
+            <button type="button" class="vc-row" data-variant="Mgr" aria-pressed="false"><span class="vc-radio" aria-hidden="true"></span><span class="vc-text"><b data-i18n="vcMgr">Manager assistant</b><small data-i18n="vcMgrD">Reports and proposals: prompts help you decide</small></span></button>
           </div>
-          <figcaption data-i18n="variantsCap">The Framing variants card in Sphere</figcaption>
+          <figcaption data-i18n="vdHint">Tap a variant to compare its prompt with Standard.</figcaption>
         </figure>
+        <div class="variant-demo" id="variantDemo" aria-live="polite">
+          <b class="vd-label" data-i18n="captureLabel">Your capture</b>
+          <p class="vd-cap" dir="auto"></p>
+          <div class="vd-prompt"><b data-i18n="vcStd">Standard</b><p class="vd-std" dir="auto"></p></div>
+          <div class="vd-prompt vd-var"><b class="vd-name"></b><p class="vd-out" dir="auto"></p></div>
+          <p class="vd-note" data-i18n="vdNote">Brief prompts from Sphere's own tests. The captures are invented.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -285,7 +291,7 @@ Maya: Also, the keys go back on Friday.</p>
   <section id="cloud">
     <div class="wrap">
       <h2 data-i18n="s5h">Sphere Cloud is optional.</h2>
-      <p class="lead" data-i18n="s5p">Capture and reading work on your phone. Framing and Cloud reading ask before their first use. Sorting starts when you give Sphere access to your Sphere folder.</p>
+      <p class="lead" data-i18n="s5p">Capture and reading work on your phone. Framing, Cloud reading and Sorting each ask before their first use.</p>
       <div class="cloud-grid">
         <div class="card cloud-card">
           <span class="card-icon" aria-hidden="true">

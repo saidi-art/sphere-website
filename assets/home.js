@@ -107,6 +107,32 @@ function renderHeroStatus(){
   });
 }
 
+/* Framing variants: one invented capture per variant, with the Standard and
+   the variant prompt from Sphere's own tests. Standard alone shows no pair. */
+var VARIANTS = ["Stu","Dev","Per","Mgr"];
+var variantPick = "Stu";
+var variantExample = 0;
+function renderVariants(){
+  var demo = $("#variantDemo");
+  $$("[data-variant]").forEach(function(b){
+    var on = b.dataset.variant === variantPick;
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+    b.querySelector(".vc-radio").classList.toggle("vc-sel", on);
+  });
+  demo.querySelector(".vd-cap").textContent = t("vdCaps")[variantExample];
+  demo.querySelector(".vd-std").textContent = t("vdStds")[variantExample];
+  demo.querySelector(".vd-name").textContent = t("vc" + VARIANTS[variantExample]);
+  demo.querySelector(".vd-out").textContent = t("vdVars")[variantExample];
+  demo.querySelector(".vd-var").hidden = variantPick === "Std";
+}
+$$("[data-variant]").forEach(function(b){
+  b.addEventListener("click", function(){
+    variantPick = b.dataset.variant;
+    if (variantPick !== "Std") variantExample = VARIANTS.indexOf(variantPick);
+    renderVariants();
+  });
+});
+
 function renderSorting(){
   $("#sortStatus").textContent = sortConfirmed ? t("confirmed") : "";
   $("#confirmBtn").disabled = sortConfirmed;
@@ -138,6 +164,7 @@ function applyLang(next){
   $$("[data-join-msg]").forEach(function(m){ m.textContent = ""; m.className = "join-msg"; });
   renderCaptureStatus();
   renderFraming();
+  renderVariants();
   renderSorting();
   renderHeroStatus();
 }
