@@ -53,7 +53,7 @@ window.STR = {
   "friend_2": "Gets Sphere from Google Play.",
   "friend_3": "Signs in. The code is already filled in.",
   "friend_4": "Taps Redeem. Plus starts for 30 days.",
-  "friend_note": "Plus ends by itself after 30 days. Your friend pays nothing.",
+  "friend_note": "Plus ends by itself after 30 days. The gift covers Plus, not the price of Sphere on Google Play.",
 
   "given_eyebrow": "After",
   "given_title": "You see that it was given. Not who.",

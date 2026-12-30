@@ -87,8 +87,20 @@ h1 .accent{color:inherit}
 .phone{border:1px solid var(--control)}
 .vc-radio{border-color:var(--muted)!important} .vc-actions span:first-child{color:var(--muted)!important}
 
-/* framing variants: a small mention, text and card side by side */
-@media (min-width:861px){.variants-block{grid-template-columns:minmax(0,440px) 300px;justify-content:start;gap:56px}}
+/* framing variants: the card picks an example, the comparison shows beside it */
+.variants-block{align-items:start;grid-template-columns:minmax(0,1fr)}
+.variants-fig{text-align:start}
+button.vc-row{width:100%;border:0;background:none;color:inherit;font:inherit;text-align:start;cursor:pointer;border-radius:10px}
+button.vc-row:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.variant-demo{min-width:0}
+.vd-label,.vd-prompt b{display:block;font-size:13.5px;color:var(--muted);margin-bottom:4px}
+.vd-cap{white-space:pre-line;overflow-wrap:anywhere;font-size:14.5px;line-height:1.55;color:var(--ink);background:var(--quiet);border-radius:14px;padding:14px 16px;margin:0 0 18px}
+.vd-prompt{border-inline-start:3px solid var(--line);padding-inline-start:14px;margin-bottom:16px}
+.vd-prompt p{margin:0;font-size:16px;line-height:1.55;color:var(--ink);overflow-wrap:anywhere}
+.vd-var{border-inline-start-color:var(--accent)} .vd-var b{color:var(--accent)}
+.vd-note{font-size:13.5px;color:var(--muted);margin:0}
+@media (min-width:861px){.variants-block{grid-template-columns:minmax(0,1fr) 340px;grid-template-rows:auto 1fr;gap:22px 56px}
+.variants-copy{grid-area:1/1}.variant-demo{grid-area:2/1}.variants-fig{grid-area:1/2/3/3}}
 
 /* Wallet page */
 .wv{--wpanel:#FFFFFF;--wem:#191919;--wbrass:#5F5A52;--wink2:#5F5A52;--wsoft:#F1EDE5;--wbg2:#F1EDE5;--wline:#E8E3DA}
