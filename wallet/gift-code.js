@@ -4,7 +4,7 @@ window.GiftCode=(function(){
     prefix:'SPHR',                       // owner decision 3 (default SPHR-)
     alphabet:'ABCDEFGHJKMNPQRSTUVWXYZ23456789', // no 0, O, 1, I, L
     packageId:'app.scrollrsi.sphere',  // Sphere's Play package name (dev)
-    playLive:false                         // false until the Play listing is public
+    playLive:true                          // the Play listing is public
   };
   const re=new RegExp('^'+CFG.prefix+'(['+CFG.alphabet+']{3})(['+CFG.alphabet+']{3})$');
   function normalize(raw){ // case, spaces and dashes do not matter

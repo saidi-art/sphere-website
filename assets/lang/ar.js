@@ -3,7 +3,7 @@ window.SPHERE_STRINGS = window.SPHERE_STRINGS || {};
 window.SPHERE_STRINGS.ar = { privacy:"الخصوصية", deletion:"الحذف", byLine:"Sphere من KubeAI",
   eyebrow:"Sphere لنظام Android", h1a:"التقط هنا.", h1b:"ضعه هناك.",
   heroSub:"يطفو Sphere فوق تطبيقاتك. التقط أي شاشة، واحصل على نص نظيف، وأرسله إلى أي روبوت محادثة أو مشروع.",
-  emailPh:"بريدك الإلكتروني", joinBtn:"انضم إلى القائمة", comingSoon:"قريبًا على Google Play",
+  emailPh:"بريدك الإلكتروني", joinBtn:"انضم إلى القائمة", comingSoon:"قريبًا على Google Play", playBtnT:"احصل على Sphere من Google Play",
   heroNote:"رسالة واحدة عند الإطلاق، ثم تُحذف القائمة.",
   trust:"بدون إعلانات · بدون تحليلات · بدون تتبع",
   chatTitle:"محادثة المطبخ", chatSub:"4 أشخاص",
